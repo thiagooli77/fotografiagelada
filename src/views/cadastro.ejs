@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro Imagens.io</title>
+    <link rel="stylesheet" href="/css/cadastro.css">
+</head>
+
+<body>
+    <div class="container">
+    <h1>Cadastro</h1>
+    <form action="/cadastro" method="POST">
+        <input type="text" name="nome" placeholder="Nome Completo" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="password" name="senha" placeholder="Senha" required>
+        <input type="tel" name="telefone" placeholder="telefone" required>
+        <input type="text" name="nick_name" placeholder="Nome de Usuário" required>
+        <button type="submit">Registrar</button>
+    </form>
+    <h1>Já tem uma conta? <a href="/login">Faça login</a></h1>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Imagens.io. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
